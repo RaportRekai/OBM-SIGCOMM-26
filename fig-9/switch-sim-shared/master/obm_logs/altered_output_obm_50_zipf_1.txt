@@ -1,0 +1,9 @@
+4028
+582
+4611
+dropped packets = 582
+time = 64501.000000
+OBM
+packets served = 4028
+749.383730 gbps per port
+48324640.0 divide this value by max time

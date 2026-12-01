@@ -1,0 +1,7 @@
+16.0
+dropped_packet = 552
+Over in time = 92169.230769
+packets served = 3076
+ABM algo
+400.480721 gbps per port
+36900640.0 divide this value by max time

@@ -1,0 +1,21 @@
+--- Starting Simulation for Burst=30 ---
+Loading raw model: ./model_ports8_trees1_depth4.joblib...
+CREDENCE: Optimized model ready.
+Error loading model: name 'found' is not defined
+
+==============================
+      SIMULATION RESULTS      
+==============================
+dropped_packet = 313
+Over in t = 81632
+packets served = 3458
+200Byte packet sent = 0
+1500Byte packet sent = 3458
+CREDENCE algo
+508.1909 Gbps (Aggregate)
+63.5239 Gbps (Per Port Average)
+ML Drops per Port: [229, 0, 0, 0, 0, 0, 0, 0]
+Total ML Drops: 229
+==============================
+
+Log file saved to: master/credence_logs/output_credence_30_zipf_1.txt

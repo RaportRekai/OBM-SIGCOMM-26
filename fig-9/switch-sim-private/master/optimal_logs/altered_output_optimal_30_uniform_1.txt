@@ -1,0 +1,6 @@
+dropped packets = 749
+time = 66991.794872
+LQD
+packets served = 3439
+616.015739 gbps per port
+41256640.0 divide this value by max time

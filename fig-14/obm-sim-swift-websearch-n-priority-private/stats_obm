@@ -1,0 +1,20 @@
+Average FCT short flows: 21.432us
+p99 FCT short flows: 172.681us
+p99.9 FCT short flows: 397.532us
+Average FCT long flows: 3176.453us
+p99 FCT long flows: 12231.029us
+p99.9 FCT long flows: 17762.328us
+Total recv throughput (short, n=2603): 67098.34 Gbps
+Average recv throughput (short): 25.777 Gbps
+Total recv throughput (long, n=1889): 28766.13 Gbps
+Average recv throughput (long): 15.228 Gbps
+Average FCT short flows: 12.215us
+p99 FCT short flows: 34.751us
+p99.9 FCT short flows: 167.826us
+Average FCT long flows: 2236.662us
+p99 FCT long flows: 8035.68us
+p99.9 FCT long flows: 11708.238us
+Total recv throughput (short, n=1722): 50188.92 Gbps
+Average recv throughput (short): 29.146 Gbps
+Total recv throughput (long, n=1326): 27731.75 Gbps
+Average recv throughput (long): 20.914 Gbps

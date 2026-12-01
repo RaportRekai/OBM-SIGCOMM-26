@@ -1,0 +1,10 @@
+dropped_packet = 309
+Over in t = 83291.000000
+packets served = 3319
+200Byte packet sent = 0
+1500Byte packet sent = 3319
+CREDENCE algo
+478.178915 Gbps (Aggregate)
+478.178915 Gbps (Per Port Average)
+ML Drops per Port: [229, 0, 0, 0, 0, 0, 0, 0]
+Total ML Drops: 229

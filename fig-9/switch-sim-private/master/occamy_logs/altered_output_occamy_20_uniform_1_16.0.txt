@@ -1,0 +1,10 @@
+16.0
+dropped_packet = 1759
+Over in t = 87738.974359
+packets served = 3075
+200Byte packet sent = 0
+1500Byte packet sent = 3075
+DT algo
+420.565664 gbps per port
+36890560.0 divide this value by max time
+[2171.213333333333, 278.0, 278.0, 202.0, 145.0, 0.0, 0.0, 0.0]

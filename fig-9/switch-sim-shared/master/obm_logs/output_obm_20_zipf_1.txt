@@ -1,0 +1,9 @@
+3188
+162
+3351
+dropped packets = 162
+time = 85444
+OBM
+packets served = 3188
+447.5988951828098 gbps per port
+38244640.0 divide this value by max time

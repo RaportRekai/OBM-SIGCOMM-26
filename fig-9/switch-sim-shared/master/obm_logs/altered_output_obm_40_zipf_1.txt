@@ -1,0 +1,9 @@
+3748
+442
+4191
+dropped packets = 442
+time = 70814.000000
+OBM
+packets served = 3748
+635.128647 gbps per port
+44964640.0 divide this value by max time

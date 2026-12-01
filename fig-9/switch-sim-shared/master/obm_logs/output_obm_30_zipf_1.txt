@@ -1,0 +1,9 @@
+3468
+302
+3771
+dropped packets = 302
+time = 78129
+OBM
+packets served = 3468
+532.5121273790782 gbps per port
+41604640.0 divide this value by max time

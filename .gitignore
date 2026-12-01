@@ -1,0 +1,22 @@
+.DS_Store
+**/.DS_Store
+/obm/
+__pycache__/
+*.pyc
+
+/obm/
+/master/obm/
+
+# Python virtual environments
+/obm/
+/master/obm/
+
+# Ignore generated simulation logs
+**/junk_logs/*
+**/prev_logs/*
+**/logs/*
+
+# Preserve log directory structure
+!**/junk_logs/.gitkeep
+!**/prev_logs/.gitkeep
+!**/logs/.gitkeep

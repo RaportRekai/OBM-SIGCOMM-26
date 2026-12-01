@@ -1,0 +1,55 @@
+workloads/websearch-trace-100G-load-0.3.csv.processed-0.2
+Average FCT short flows: 11.974us
+p99 FCT short flows: 129.12us
+p99.9 FCT short flows: 150.624us
+Average FCT long flows: 1957.598us
+p99 FCT long flows: 21487.901us
+p99.9 FCT long flows: 26646.771us
+Total recv throughput (short, n=1269): 36653.14 Gbps
+Average recv throughput (short): 28.883000000000003 Gbps
+Total recv throughput (long, n=1047): 27342.7 Gbps
+Average recv throughput (long): 26.115 Gbps
+workloads/websearch-trace-100G-load-0.3.csv.processed-0.2
+Average FCT short flows: 54.631us
+p99 FCT short flows: 511.937us
+p99.9 FCT short flows: 712.01us
+Average FCT long flows: 1114.385us
+p99 FCT long flows: 4205.818us
+p99.9 FCT long flows: 4415.285us
+Total recv throughput (short, n=423): 10804.42 Gbps
+Average recv throughput (short): 25.541999999999998 Gbps
+Total recv throughput (long, n=299): 7682.44 Gbps
+Average recv throughput (long): 25.694 Gbps
+workloads/websearch-trace-100G-load-0.3.csv.processed-0.2
+Average FCT short flows: 54.631us
+p99 FCT short flows: 511.937us
+p99.9 FCT short flows: 712.01us
+Average FCT long flows: 1114.385us
+p99 FCT long flows: 4205.818us
+p99.9 FCT long flows: 4415.285us
+Total recv throughput (short, n=423): 10804.42 Gbps
+Average recv throughput (short): 25.541999999999998 Gbps
+Total recv throughput (long, n=299): 7682.44 Gbps
+Average recv throughput (long): 25.694 Gbps
+workloads/websearch-trace-100G-load-0.6.csv.processed-0.2
+Average FCT short flows: 97.083us
+p99 FCT short flows: 509.244us
+p99.9 FCT short flows: 885.904us
+Average FCT long flows: 1283.543us
+p99 FCT long flows: 3488.461us
+p99.9 FCT long flows: 4415.038us
+Total recv throughput (short, n=856): 16189.63 Gbps
+Average recv throughput (short): 18.913 Gbps
+Total recv throughput (long, n=388): 5957.84 Gbps
+Average recv throughput (long): 15.355 Gbps
+workloads/websearch-trace-100G-load-0.9.csv.processed-0.2
+Average FCT short flows: 116.004us
+p99 FCT short flows: 784.764us
+p99.9 FCT short flows: 1484.164us
+Average FCT long flows: 1404.901us
+p99 FCT long flows: 4091.161us
+p99.9 FCT long flows: 4414.885us
+Total recv throughput (short, n=1299): 22777.85 Gbps
+Average recv throughput (short): 17.535 Gbps
+Total recv throughput (long, n=449): 4839.72 Gbps
+Average recv throughput (long): 10.779 Gbps

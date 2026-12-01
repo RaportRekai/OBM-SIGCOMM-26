@@ -1,0 +1,9 @@
+4026
+721
+4748
+dropped packets = 721
+time = 60578
+OBM
+packets served = 4026
+796.7671431872957 gbps per port
+48266560.0 divide this value by max time

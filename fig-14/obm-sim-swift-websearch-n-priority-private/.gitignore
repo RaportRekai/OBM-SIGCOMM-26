@@ -1,0 +1,11 @@
+# 1. Ignore any folder ending in "logs" (e.g. logs, error_logs)
+*logs/
+
+# 2. BUT keep "training_logs" folders
+!training_logs/
+
+# 3. Other rules
+__pycache__/
+workloads/
+*.csv
+reordering*.txt

@@ -1,0 +1,9 @@
+3676
+511
+4188
+dropped packets = 511
+time = 69808
+OBM
+packets served = 3676
+631.7419206967683 gbps per port
+44100640.0 divide this value by max time

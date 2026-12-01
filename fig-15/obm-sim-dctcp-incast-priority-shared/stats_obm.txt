@@ -1,0 +1,16 @@
+workloads/incast-trace-100G-degree-0.2.csv.processed
+p99 FCT short flows: 33.6us
+Total recv throughput (long, n=32): 1312.0 Gbps
+Average recv throughput (long): 41.0 Gbps
+workloads/incast-trace-100G-degree-0.4.csv.processed
+p99 FCT short flows: 304.356us
+Total recv throughput (long, n=14): 527.96 Gbps
+Average recv throughput (long): 37.711 Gbps
+workloads/incast-trace-100G-degree-0.6.csv.processed
+p99 FCT short flows: 303.684us
+Total recv throughput (long, n=14): 526.85 Gbps
+Average recv throughput (long): 37.632 Gbps
+workloads/incast-trace-100G-degree-0.8.csv.processed
+p99 FCT short flows: 454.62us
+Total recv throughput (long, n=14): 564.06 Gbps
+Average recv throughput (long): 40.29 Gbps

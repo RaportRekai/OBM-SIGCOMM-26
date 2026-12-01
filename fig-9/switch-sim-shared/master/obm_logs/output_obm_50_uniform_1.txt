@@ -1,0 +1,121 @@
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 6, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 5, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 4, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 3, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 2, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 1, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 0, 80, 19]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 6, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 5, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 4, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 3, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 2, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 1, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 0, 80, 19]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 6, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 5, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 4, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 3, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 2, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 1, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [4, 0, 80, 19]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 6, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 5, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 4, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 3, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 2, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 1, 80, 0]
+13
+removing the packet from buffer = [-1, -1, -1, -1]
+13
+removing the packet from buffer = [3, 0, 80, 19]
+4374
+934
+5308
+dropped packets = 934
+time = 64482
+OBM
+packets served = 4374
+813.6422567538227 gbps per port
+52465280.0 divide this value by max time
