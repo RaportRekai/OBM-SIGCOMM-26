@@ -22,3 +22,27 @@ workloads/websearch-trace-100G-load-0.9.csv.processed
 p99 FCT short flows: 1648.381us
 Total recv throughput (long, n=410): 2445.86 Gbps
 Average recv throughput (long): 5.966 Gbps
+workloads/websearch-trace-100G-load-0.3.csv.processed
+p99 FCT short flows: 289.341us
+Total recv throughput (long, n=297): 4747.8 Gbps
+Average recv throughput (long): 15.986 Gbps
+workloads/websearch-trace-100G-load-0.6.csv.processed
+p99 FCT short flows: 960.346us
+Total recv throughput (long, n=411): 3279.81 Gbps
+Average recv throughput (long): 7.98 Gbps
+workloads/websearch-trace-100G-load-0.9.csv.processed
+p99 FCT short flows: 1648.381us
+Total recv throughput (long, n=410): 2445.86 Gbps
+Average recv throughput (long): 5.966 Gbps
+workloads/websearch-trace-100G-load-0.3.csv.processed
+p99 FCT short flows: 289.341us
+Total recv throughput (long, n=297): 4747.8 Gbps
+Average recv throughput (long): 15.986 Gbps
+workloads/websearch-trace-100G-load-0.6.csv.processed
+p99 FCT short flows: 960.346us
+Total recv throughput (long, n=411): 3279.81 Gbps
+Average recv throughput (long): 7.98 Gbps
+workloads/websearch-trace-100G-load-0.9.csv.processed
+p99 FCT short flows: 1648.381us
+Total recv throughput (long, n=962): 3369.74 Gbps
+Average recv throughput (long): 3.503 Gbps

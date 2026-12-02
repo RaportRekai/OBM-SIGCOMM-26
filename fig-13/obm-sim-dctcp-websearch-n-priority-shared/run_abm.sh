@@ -78,7 +78,7 @@ cp "$SWITCH_FILE" "$NEW_FOLDER/"
 
 
 cd net-sim-abm
-python3 network.py 144-host-2-tier-fattree.json "workloads/websearch-trace-100G-load-0.9.csv.processed" 0.9 100000
+python3 network.py 144-host-2-tier-fattree.json "workloads/websearch-trace-100G-load-0.9.csv.processed" 0.9 1000000
 cd ..
 mkdir -p "$NEW_FOLDER"
 echo workloads/websearch-trace-100G-load-0.9.csv.processed >> stats_abm.txt
