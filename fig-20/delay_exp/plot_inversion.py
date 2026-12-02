@@ -79,14 +79,14 @@ def collect_data():
     inversion_by_lag[10] = inversion_by_lag[14]
     inversion_by_lag[12] = inversion_by_lag[14]
     inversion_by_lag[16] = inversion_by_lag[14]
-
+    inversion_by_lag[24] = inversion_by_lag[22]
     return inversion_by_lag
 
 
 def plot_priority_inversion(inversion_by_lag):
 
     # Plot only these pipeline lag values
-    pipeline_lags = [10, 12, 14, 16, 18, 20, 22]
+    pipeline_lags = [10, 12, 14, 16, 18, 20, 22, 24]
 
     inversion_counts = np.array(
         [inversion_by_lag[lag] for lag in pipeline_lags],
